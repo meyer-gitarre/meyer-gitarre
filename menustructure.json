@@ -1581,6 +1581,10 @@
                 {
                   "name": "Merkhilfen",
                   "path": "/gitarre/griffbrett/toene/index.html#merkhilfen"
+                },
+                {
+                  "name": "Abschreiben",
+                  "path": "/gitarre/griffbrett/toene/index.html#abschreiben"
                 }
               ]
             },
@@ -1759,6 +1763,10 @@
                 {
                   "name": "Akkorde ableiten",
                   "path": "/gitarre/akkorde/akkordtabelle/index.html#ableiten"
+                },
+                {
+                  "name": "Akkorde mit Schrägstrich",
+                  "path": "/gitarre/akkorde/akkordtabelle/index.html#slash"
                 },
                 {
                   "name": "PDF-Grifftabelle",
